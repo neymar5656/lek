@@ -1,3 +1,4 @@
 '''lab itf'''
 def main():
+    print('HEEHEEHEEEHEEEHEHHEHEHHEHEHEHEHEHEHEHEHEHEHEHHEHEHHEH')
 main()

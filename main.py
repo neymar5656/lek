@@ -1,4 +1,4 @@
 '''lab itf'''
 def main():
-    print('sittavee')
+    print('sitta_wiro')
 main()
